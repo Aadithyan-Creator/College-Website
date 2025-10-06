@@ -1,0 +1,91 @@
+/* === Global Styles === */
+body {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb, #90caf9);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1d1a1a;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Heading === */
+.main-head {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  font-size: 32px;
+  font-weight: 600;
+  color: #0d47a1;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* === Registration Form Wrapper === */
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding-bottom: 40px;
+}
+
+/* === Common Section Styles (Reusable for all fieldsets) === */
+fieldset {
+  width: 800px;                    /* ✅ Consistent width across all */
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 25px 30px;
+  background: linear-gradient(135deg, #e8f0fe, #cfd8dc, #d0f7d5);
+  box-shadow: 0 15px 10px rgba(0, 0, 0, 0.08);
+}
+
+legend {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a237e;
+  padding: 0 10px;
+  margin-bottom: 10px;
+}
+
+/* === Form Groups === */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 100;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #b0bec5;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 6px rgba(66, 165, 245, 0.3);
+}
+
+/* === Section-Specific Styling (Just for subtle variation) === */
+.personal-info,
+.contact-info,
+.qualification-info {
+  background: linear-gradient(135deg, #f3f8ff, #e1f5fe, #e8f5e9);
+}
+
+/* === Optional Hover Effect === */
+fieldset:hover {
+  transform: scale(1.01);
+  transition: all 0.25s ease;
+  box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
+}

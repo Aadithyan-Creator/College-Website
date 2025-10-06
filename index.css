@@ -1,0 +1,50 @@
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* search left, right-section right */
+    padding: 10px 20px;
+    background-color: #f2f2f2;
+    gap: 20px;
+}
+
+.search-bar {
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* space between logo and links */
+}
+
+/* Logo */
+.logo a {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Top items links */
+.top-items {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.top-items li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.top-items li a:hover {
+    transform: scale(1.05);
+    color: #FF5733;
+}

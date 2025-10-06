@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+      <!-- In <head> of every page -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="registration.css" rel="stylesheet"> <!-- Custom CSS -->
+</head>
+<body>
+    <h2 class="main-head">Registration Form</h2>
+
+    <form class="registration-form">
+        <fieldset class="personal-info">
+            <legend>Personal Information</legend>
+
+            <div class="form-group">
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" required>
+            </div>
+
+            <div class="form-group">
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="" disabled selected>Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+            </div>
+
+            <div class="form-group">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+            <label for="nationality">Nationality:</label>
+            <input type="text" id="nationality" name="nationality" required>
+            </div>
+
+            <div class="form-group">
+            <label for="category">Category:</label>
+            <select id="category" name="category">
+                <option value="" disabled selected>Select</option>
+                <option>General</option>
+                <option>OBC</option>
+                <option>SC</option>
+                <option>ST</option>
+            </select>
+            </div>
+
+            <div class="form-group">
+            <label for="aadhar">Aadhar / ID Number:</label>
+            <input type="text" id="aadhar" name="aadhar" maxlength="12" required>
+            </div>
+
+            <div class="form-group">
+            <label>Upload Your Photo:</label>
+            <input type="file" id="photoUpload" name="photoUpload" accept="image/*">
+            </div>
+        </fieldset>
+
+        <fieldset class="contact-info">
+        <legend>Contact Details</legend>
+
+        <div class="form-group">
+            <label for="phone">Mobile Number:</label>
+            <input type="tel" id="phone" name="phone" maxlength="10" pattern="[0-9]{10}" required placeholder="Enter 10-digit number">
+        </div>
+
+        <div class="form-group">
+            <label for="alt-phone">Alternate Contact Number:</label>
+            <input type="tel" id="alt-phone" name="alt-phone" maxlength="10" pattern="[0-9]{10}" placeholder="Optional">
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-Mail:</label>
+            <input type="email" id="email" name="email" required placeholder="example@email.com">
+        </div>
+
+        <div class="form-group">
+            <label for="address">Residential Address:</label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter full address" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="city">City / Town:</label>
+            <input type="text" id="city" name="city" required>
+        </div>
+
+        <div class="form-group">
+            <label for="state">State:</label>
+            <input type="text" id="state" name="state" required>
+        </div>
+
+        <div class="form-group">
+            <label for="pincode">Pincode:</label>
+            <input type="text" id="pincode" name="pincode" maxlength="6" pattern="[0-9]{6}" required>
+        </div>
+        </fieldset>
+
+        <fieldset class="qualification-info">
+        <legend>Academic Qualifications</legend>
+
+        <!-- 10th Details -->
+        <div class="form-group">
+            <label for="tenth-school">10th School Name:</label>
+            <input type="text" id="tenth-school" name="tenth-school" required>
+        </div>
+
+        <div class="form-group">
+            <label for="tenth-board">10th Board:</label>
+            <input type="text" id="tenth-board" name="tenth-board" required placeholder="e.g. CBSE, ICSE, State Board">
+        </div>
+
+        <div class="form-group">
+            <label for="tenth-year">Year of Passing (10th):</label>
+            <input type="number" id="tenth-year" name="tenth-year" min="1990" max="2025" required>
+        </div>
+
+        <div class="form-group">
+            <label for="tenth-marks">Percentage / Grade (10th):</label>
+            <input type="text" id="tenth-marks" name="tenth-marks" required placeholder="e.g. 85% or A+">
+        </div>
+
+        <hr>
+
+        <!-- 12th Details -->
+        <div class="form-group">
+            <label for="twelfth-school">12th School Name:</label>
+            <input type="text" id="twelfth-school" name="twelfth-school" required>
+        </div>
+
+        <div class="form-group">
+            <label for="twelfth-board">12th Board:</label>
+            <input type="text" id="twelfth-board" name="twelfth-board" required placeholder="e.g. CBSE, ICSE, State Board">
+        </div>
+
+        <div class="form-group">
+            <label for="twelfth-year">Year of Passing (12th):</label>
+            <input type="number" id="twelfth-year" name="twelfth-year" min="1990" max="2025" required>
+        </div>
+
+        <div class="form-group">
+            <label for="twelfth-marks">Percentage / Grade (12th):</label>
+            <input type="text" id="twelfth-marks" name="twelfth-marks" required placeholder="e.g. 90% or A+">
+        </div>
+
+        <hr>
+
+        <!-- Optional Higher Education -->
+        <div class="form-group">
+            <label for="higher-edu">Higher Education (if any):</label>
+            <input type="text" id="higher-edu" name="higher-edu" placeholder="e.g. B.Com, Diploma in IT">
+        </div>
+
+        <div class="form-group">
+            <label for="higher-year">Year of Completion (Higher Education):</label>
+            <input type="number" id="higher-year" name="higher-year" min="1990" max="2025">
+        </div>
+
+        <div class="form-group">
+            <label for="higher-marks">Percentage / Grade (Higher Education):</label>
+            <input type="text" id="higher-marks" name="higher-marks" placeholder="e.g. 72% or B+">
+        </div>
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
